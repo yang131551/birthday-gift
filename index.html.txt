@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我们的故事 | The Story of Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hello, My World.</h1>
+        <p class="subtitle">// 这是一个关于我们的无限循环程序</p>
+        <div id="timer">我们要一起运行: <span id="days">0</span> 天了</div>
+    </header>
+
+    <div class="timeline">
+        
+        <div class="container left">
+            <div class="content">
+                <h2>2022-05-20</h2>
+                <p class="code-comment">// TODO: 第一次遇见你</p>
+                <p>那天天气很好，但我只记得你的笑。</p>
+                </div>
+        </div>
+
+        <div class="container right">
+            <div class="content">
+                <h2>2022-06-01</h2>
+                <p class="code-comment">// NOTE: 第一次约会</p>
+                <p>吃了火锅，你把我的那份肉也吃了。Bug confirmed: 你很能吃。</p>
+            </div>
+        </div>
+
+        <div class="container left">
+            <div class="content">
+                <h2>Today</h2>
+                <p class="code-comment">// EVENT: 生日快乐</p>
+                <p>祝你生日快乐！未来的每一个版本迭代，我都要在场。</p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Made with &lt;3 by YourName</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

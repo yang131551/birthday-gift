@@ -1,0 +1,82 @@
+/* 全局极客暗黑风 */
+body {
+    background-color: #1e1e1e; /* VS Code 背景色 */
+    font-family: 'Courier New', Courier, monospace; /* 代码字体 */
+    color: #d4d4d4;
+    margin: 0;
+}
+
+/* 头部样式 */
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: #252526;
+    border-bottom: 2px solid #007acc;
+}
+
+h1 { color: #569cd6; } /* 蓝色关键字色 */
+.subtitle { color: #6a9955; font-style: italic; } /* 绿色注释色 */
+.code-comment { color: #6a9955; font-weight: bold; margin-bottom: 5px;}
+
+/* 时间轴主线 */
+.timeline {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+/*那条竖线*/
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    background-color: #007acc;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -3px;
+}
+
+/* 左右容器 */
+.container {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+    box-sizing: border-box;
+    opacity: 0; /* 初始隐藏，为了做动画 */
+    transform: translateY(50px);
+    transition: all 1s ease; /* 动画过渡 */
+}
+
+.left { left: 0; }
+.right { left: 50%; }
+
+/* 内容框 */
+.content {
+    padding: 20px;
+    background-color: #2d2d30;
+    border-radius: 6px;
+    border-left: 4px solid #ce9178; /* 橙色边框 */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.content img {
+    max-width: 100%;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* 滚动出现的动画类 */
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 手机端适配：线移到左边 */
+@media screen and (max-width: 600px) {
+    .timeline::after { left: 31px; }
+    .container { width: 100%; padding-left: 70px; padding-right: 25px; }
+    .left, .right { left: 0; }
+}
